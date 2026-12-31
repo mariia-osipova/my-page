@@ -1,5 +1,30 @@
 <!DOCTYPE html><html lang="en-us"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mariia Osipova</title><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="canonical" href="https://mariia-osipova.github.io/my-page/"><link rel="alternate" type="application/atom+xml" href="https://mariia-osipova.github.io/my-page/feed.xml" title="Mariia Osipova - RSS"><link rel="alternate" type="application/json" href="https://mariia-osipova.github.io/my-page/feed.json" title="Mariia Osipova - JSON"><meta property="og:title" content="Mariia Osipova"><meta property="og:site_name" content="Mariia Osipova"><meta property="og:description" content=""><meta property="og:url" content="https://mariia-osipova.github.io/my-page/"><meta property="og:type" content="website"><link rel="shortcut icon" href="https://mariia-osipova.github.io/my-page/media/website/Group-15.png" type="image/x-icon"><link rel="stylesheet" href="/my-page/assets/css/style.css?v=cards-55425c3-20260901">
     <link rel="stylesheet" href="/my-page/assets/css/portfolio-topbar.css?v=11"><link rel="stylesheet" href="/my-page/assets/css/wander-type.css?v=11"><style>
+/* Use the same left-to-right column order for all and any filtered subset. */
+@media (min-width:701px) {
+  .home-template .wrapper.feed,
+  .home-template .wrapper.feed.feed--filtered {
+    display:grid;
+    column-count:auto;
+    grid-template-columns:repeat(3, minmax(0,1fr));
+    gap:28px;
+    align-items:start;
+  }
+  .home-template .wrapper.feed > .feed__item {
+    display:block;
+    margin:0!important;
+    min-width:0;
+  }
+  .home-template .wrapper.feed > .feed__item.is-hidden {
+    display:none!important;
+  }
+}
+@media (min-width:701px) and (max-width:1100px) {
+  .home-template .wrapper.feed,
+  .home-template .wrapper.feed.feed--filtered {
+    grid-template-columns:repeat(2, minmax(0,1fr));
+  }
+}
 /* At phone widths, filtered results use exactly the same single-column cards as All. */
 @media (max-width:700px) {
   .feed.feed--filtered {
