@@ -135,3 +135,24 @@ body {
     display: inline-flex;
   }
 }
+
+/* Keep mobile navigation legible; match specificity of the theme's button rule. */
+@media all and (max-width: 56.1875em) {
+  .top .navbar .navbar__toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--bar-text);
+    touch-action: manipulation;
+  }
+  .top .navbar .navbar__toggle:hover { background: rgba(15, 15, 15, 0.06); }
+  .top .navbar .navbar__toggle:focus-visible { outline: 2px solid var(--bar-text); outline-offset: 2px; }
+  .top .navbar .navbar__toggle-inner,
+  .top .navbar .navbar__toggle-inner::before,
+  .top .navbar .navbar__toggle-inner::after { background-color: var(--bar-text); }
+}
