@@ -27,54 +27,6 @@
             "date_modified": "2026-10-26T00:00:00-03:00"
         },
         {
-            "id": "https://mariia-osipova.github.io/my-page/6th-post.html",
-            "url": "https://mariia-osipova.github.io/my-page/6th-post.html",
-            "title": "6th post",
-            "summary": "fhvnshjfdbvjh UHDIHEUFHUBVhbjvbv 834ufnsjfvbnj",
-            "content_html": "<p>fhvnshjfdbvjh UHDIHEUFHUBVhbjvbv 834ufnsjfvbnj</p>",
-            "image": "https://mariia-osipova.github.io/my-page/media/posts/10/66img.png",
-            "author": {
-                "name": "Mariia Osipova"
-            },
-            "tags": [
-                "ML",
-                "vision & robotics"
-            ],
-            "date_published": "2026-04-04T17:10:11-03:00",
-            "date_modified": "2026-04-04T17:10:11-03:00"
-        },
-        {
-            "id": "https://mariia-osipova.github.io/my-page/5th-post.html",
-            "url": "https://mariia-osipova.github.io/my-page/5th-post.html",
-            "title": "5th post",
-            "image": "https://mariia-osipova.github.io/my-page/media/posts/9/55img.png",
-            "author": {
-                "name": "Mariia Osipova"
-            },
-            "tags": [
-                "AI systems"
-            ],
-            "date_published": "2026-04-04T16:46:28-03:00",
-            "date_modified": "2026-04-04T16:46:28-03:00"
-        },
-        {
-            "id": "https://mariia-osipova.github.io/my-page/my-4th-post.html",
-            "url": "https://mariia-osipova.github.io/my-page/my-4th-post.html",
-            "title": "my 4th post!!!",
-            "summary": "fnvdkjnvNDKJNKJNVk jnvkjdnfv",
-            "content_html": "<p>fnvdkjnvNDKJNKJNVk jnvkjdnfv</p>",
-            "image": "https://mariia-osipova.github.io/my-page/media/posts/8/44img.png",
-            "author": {
-                "name": "Mariia Osipova"
-            },
-            "tags": [
-                "ML",
-                "vision & robotics"
-            ],
-            "date_published": "2026-04-04T16:46:11-03:00",
-            "date_modified": "2026-04-04T16:46:11-03:00"
-        },
-        {
             "id": "https://mariia-osipova.github.io/my-page/flappy-fish/",
             "url": "https://mariia-osipova.github.io/my-page/flappy-fish/",
             "title": "Flappy Fish: Genetic Algorithm Game",
@@ -92,22 +44,6 @@
             "date_modified": "2026-09-01T12:00:00-03:00"
         },
         {
-            "id": "https://mariia-osipova.github.io/my-page/my-second-post.html",
-            "url": "https://mariia-osipova.github.io/my-page/my-second-post.html",
-            "title": "my second post",
-            "summary": "hihi haha",
-            "content_html": "<p>hihi haha</p>",
-            "image": "https://mariia-osipova.github.io/my-page/media/posts/6/33img.png",
-            "author": {
-                "name": "Mariia Osipova"
-            },
-            "tags": [
-                "AI systems"
-            ],
-            "date_published": "2026-04-04T16:45:28-03:00",
-            "date_modified": "2026-04-04T16:45:28-03:00"
-        },
-        {
             "id": "https://mariia-osipova.github.io/my-page/cheese-agent/",
             "url": "https://mariia-osipova.github.io/my-page/cheese-agent/",
             "title": "Cheese Agent: A FastAPI RAG Chatbot with Vector Search",
@@ -118,8 +54,7 @@
                 "name": "Mariia Osipova"
             },
             "tags": [
-                "AI systems",
-                "ML"
+                "AI systems"
             ],
             "date_published": "2025-01-20T18:25:02-03:00",
             "date_modified": "2026-09-01T12:00:00-03:00"

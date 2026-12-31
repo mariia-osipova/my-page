@@ -33,65 +33,9 @@
 <p>This calculation uses the published matches. No new tournament was run. <a href="https://github.com/mariia-osipova/hive/tree/research/az-hive-exact-reproduction/research/az-hive-exact/results/published-bayeselo.json" target="_blank" rel="noopener noreferrer">Results and commands</a>.</p>
 <p>Data: <a href="/my-page/media/posts/hive/epochs.csv">epoch losses</a>, <a href="/my-page/media/posts/hive/metrics.csv">iteration metrics</a>, <a href="/my-page/media/posts/hive/pilot-summary.json">evaluation summary</a>. <a href="/my-page/media/posts/hive/plot_results.py">Python script for the plots</a>.</p>
 </section>]]></content></entry>
-    <entry>
-        <title>6th post</title>
-        <author>
-            <name>Mariia Osipova</name>
-        </author>
-        <link href="https://mariia-osipova.github.io/my-page/6th-post.html"/>
-        <id>https://mariia-osipova.github.io/my-page/6th-post.html</id>
-        <media:content url="https://mariia-osipova.github.io/my-page/media/posts/10/66img.png" medium="image" />
-
-        <updated>2026-04-04T17:10:11-03:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://mariia-osipova.github.io/my-page/media/posts/10/66img.png" alt="" />
-                    fhvnshjfdbvjh UHDIHEUFHUBVhbjvbv 834ufnsjfvbnj
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://mariia-osipova.github.io/my-page/media/posts/10/66img.png" class="type:primaryImage" alt="" /></p>
-                <p>fhvnshjfdbvjh UHDIHEUFHUBVhbjvbv 834ufnsjfvbnj</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>5th post</title>
-        <author>
-            <name>Mariia Osipova</name>
-        </author>
-        <link href="https://mariia-osipova.github.io/my-page/5th-post.html"/>
-        <id>https://mariia-osipova.github.io/my-page/5th-post.html</id>
-        <media:content url="https://mariia-osipova.github.io/my-page/media/posts/9/55img.png" medium="image" />
-
-        <updated>2026-04-04T16:46:28-03:00</updated>
-            <summary></summary>
-        <content></content>
-    </entry>
-    <entry>
-        <title>my 4th post!!!</title>
-        <author>
-            <name>Mariia Osipova</name>
-        </author>
-        <link href="https://mariia-osipova.github.io/my-page/my-4th-post.html"/>
-        <id>https://mariia-osipova.github.io/my-page/my-4th-post.html</id>
-        <media:content url="https://mariia-osipova.github.io/my-page/media/posts/8/44img.png" medium="image" />
-
-        <updated>2026-04-04T16:46:11-03:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://mariia-osipova.github.io/my-page/media/posts/8/44img.png" alt="" />
-                    fnvdkjnvNDKJNKJNVk jnvkjdnfv
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://mariia-osipova.github.io/my-page/media/posts/8/44img.png" class="type:primaryImage" alt="" /></p>
-                <p>fnvdkjnvNDKJNKJNVk jnvkjdnfv</p>
-            ]]>
-        </content>
-    </entry>
+    
+    
+    
     <entry>
         <title>Flappy Fish: Genetic Algorithm Game</title>
         <author>
@@ -181,29 +125,7 @@
             ]]>
         </content>
     </entry>
-    <entry>
-        <title>my second post</title>
-        <author>
-            <name>Mariia Osipova</name>
-        </author>
-        <link href="https://mariia-osipova.github.io/my-page/my-second-post.html"/>
-        <id>https://mariia-osipova.github.io/my-page/my-second-post.html</id>
-        <media:content url="https://mariia-osipova.github.io/my-page/media/posts/6/33img.png" medium="image" />
-
-        <updated>2026-04-04T16:45:28-03:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://mariia-osipova.github.io/my-page/media/posts/6/33img.png" alt="" />
-                    hihi haha
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://mariia-osipova.github.io/my-page/media/posts/6/33img.png" class="type:primaryImage" alt="" /></p>
-                <p>hihi haha</p>
-            ]]>
-        </content>
-    </entry>
+    
     <entry>
         <title>Cheese Agent: A FastAPI RAG Chatbot with Vector Search</title>
         <author>
@@ -213,7 +135,7 @@
         <id>https://mariia-osipova.github.io/my-page/cheese-agent/</id>
         <media:content url="/my-page/media/posts/5/Group-42-3.png" medium="image" />
             <category term="AI systems"/>
-            <category term="ML"/>
+            
 
 
         <updated>2026-09-01T12:00:00-03:00</updated>
