@@ -2,17 +2,17 @@
   var basePath = location.pathname.indexOf('/my-page/') === 0 ? '/my-page/' : '/';
 
   var topbarInnerHTML =
-    '<a class="logo" href="' + basePath + '">Mariia Osipova</a>' +
+    '<a class="logo" href="' + basePath + 'index.html">Mariia Osipova</a>' +
     '<nav class="navbar js-navbar">' +
     '<button class="navbar__toggle js-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false">' +
     '<span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span>' +
     '</button>' +
     '<ul class="navbar__menu">' +
-    '<li><a href="' + basePath + '" title="home" target="_self"><span class="nav-link__label">home</span></a></li>' +
-    '<li><a href="' + basePath + 'playgrounds/" target="_self"><span class="nav-link__label">playgrounds</span></a></li>' +
-    '<li><a href="' + basePath + 'about/" target="_self"><span class="nav-link__label">about</span></a></li>' +
-    '<li><a href="' + basePath + 'contact/" target="_self"><span class="nav-link__label">contact</span></a></li>' +
-    '<li><a href="' + basePath + 'cv/" target="_self"><span class="nav-link__label">CV</span></a></li>' +
+    '<li><a href="' + basePath + 'index.html" title="home" target="_self"><span class="nav-link__label">home</span></a></li>' +
+    '<li><a href="' + basePath + 'playgrounds/index.html" target="_self"><span class="nav-link__label">playgrounds</span></a></li>' +
+    '<li><a href="' + basePath + 'about/index.html" target="_self"><span class="nav-link__label">about</span></a></li>' +
+    '<li><a href="' + basePath + 'contact/index.html" target="_self"><span class="nav-link__label">contact</span></a></li>' +
+    '<li><a href="' + basePath + 'cv/index.html" target="_self"><span class="nav-link__label">CV</span></a></li>' +
     '</ul>' +
     '</nav>';
 
